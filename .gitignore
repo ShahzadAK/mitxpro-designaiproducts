@@ -1,0 +1,15 @@
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore build artifacts
+/build/
+/dist/
+
+# Ignore log files
+*.log
+
+# Ignore OS and editor-specific files
+.DS_Store
+.vscode/
+
